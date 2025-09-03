@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Сайт с картинкой</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 20px;
+      background-color: #6ce2ff;
+      text-align: center;
+      color: #333;
+    }
+    img {
+      max-width: 80%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-top: 20px;
+    }
+    div button {
+      background-color:aqua;
+      padding: 12px 24px;
+      font-size: 40px;
+      cursor: pointer;
+      color:red
+    }
+  </style>
+</head>
+<body>
+  <h1>Добро пожаловать на мой сайт</h1>
+  <p>Ниже изображение, которое вы можете заменить на любое другое.</p>
+  <img src="https://img.ixbt.site/live/topics/preview/00/04/30/77/dc2204366f.jpg" alt="Пример картинки" />
+  <div>
+    <button>
+      Help
+    </button>
+  </div>
+</body>
+</html>
